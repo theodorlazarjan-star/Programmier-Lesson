@@ -2,105 +2,547 @@
 
 ## Basic Syntax
 
-| Example | Description |
-| --- | --- |
-| <code>x = <a href="https://www.mathworks.com/help/matlab/ref/pi.html">pi</a></code> | Create variables and assign values with the equal sign (=).<br>The left side (x) is the variable name, and the right side (pi) is its value. |
-| <code>y = <a href="https://www.mathworks.com/help/matlab/ref/sin.html">sin</a>(-5)</code> | Provide inputs to a function using parentheses. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+x = pi
+```
+
+</td>
+<td>Create variables and assign values with the equal sign (=).<br>The left side (x) is the variable name, and the right side (pi) is its value.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+y = sin(-5)
+```
+
+</td>
+<td>Provide inputs to a function using parentheses.</td>
+</tr>
+</tbody>
+</table>
 
 ## Desktop Management
 
-| Function | Example | Description |
-| --- | --- | --- |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/save.html">save</a></code> | <code><a href="https://www.mathworks.com/help/matlab/ref/save.html">save</a> data.mat</code> | Save your current workspace to a MAT-file. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/load.html">load</a></code> | <code><a href="https://www.mathworks.com/help/matlab/ref/load.html">load</a> data.mat</code> | Load the variables in a MAT-file to the workspace. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/clear.html">clear</a></code> | <code><a href="https://www.mathworks.com/help/matlab/ref/clear.html">clear</a></code> | Clear all variables from the workspace. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/clc.html">clc</a></code> | <code><a href="https://www.mathworks.com/help/matlab/ref/clc.html">clc</a></code> | Clear all text from the Command Window. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/format.html">format</a></code> | <code><a href="https://www.mathworks.com/help/matlab/ref/format.html">format</a> long</code> | Change how numeric output appears in the Command Window. |
+<table>
+<thead><tr><th align="left">Function</th><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td><code>save</code></td>
+<td>
+
+```matlab
+save data.mat
+```
+
+</td>
+<td>Save your current workspace to a MAT-file.</td>
+</tr>
+<tr>
+<td><code>load</code></td>
+<td>
+
+```matlab
+load data.mat
+```
+
+</td>
+<td>Load the variables in a MAT-file to the workspace.</td>
+</tr>
+<tr>
+<td><code>clear</code></td>
+<td>
+
+```matlab
+clear
+```
+
+</td>
+<td>Clear all variables from the workspace.</td>
+</tr>
+<tr>
+<td><code>clc</code></td>
+<td>
+
+```matlab
+clc
+```
+
+</td>
+<td>Clear all text from the Command Window.</td>
+</tr>
+<tr>
+<td><code>format</code></td>
+<td>
+
+```matlab
+format long
+```
+
+</td>
+<td>Change how numeric output appears in the Command Window.</td>
+</tr>
+</tbody>
+</table>
 
 ## Array Types
 
-| Example | Description |
-| --- | --- |
-| `4` | scalar |
-| `[3 5]` | row vector |
-| `[1;3]` | column vector |
-| `[3 4 5; 6 7 8]` | matrix |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+4
+```
+
+</td>
+<td>scalar</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[3 5]
+```
+
+</td>
+<td>row vector</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[1;3]
+```
+
+</td>
+<td>column vector</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[3 4 5; 6 7 8]
+```
+
+</td>
+<td>matrix</td>
+</tr>
+</tbody>
+</table>
 
 ## Evenly Spaced Vectors
 
-| Example | Description |
-| --- | --- |
-| `1:4` | Create a vector from 1 to 4, spaced by 1, using the colon operator (:). |
-| `1:0.5:4` | Create a vector from 1 to 4, spaced by 0.5. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/double.linspace.html">linspace</a>(1,10,5)</code> | Create a vector with 5 elements. The values are evenly spaced from 1 to 10. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+1:4
+```
+
+</td>
+<td>Create a vector from 1 to 4, spaced by 1, using the colon operator (:).</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+1:0.5:4
+```
+
+</td>
+<td>Create a vector from 1 to 4, spaced by 0.5.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+linspace(1,10,5)
+```
+
+</td>
+<td>Create a vector with 5 elements. The values are evenly spaced from 1 to 10.</td>
+</tr>
+</tbody>
+</table>
 
 ## Matrix Creation
 
-| Example | Description |
-| --- | --- |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/double.rand.html">rand</a>(2)</code> | Create a square matrix with 2 rows and 2 columns. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/zeros.html">zeros</a>(2,3)</code> | Create a rectangular matrix with 2 rows and 3 columns of 0s. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/ones.html">ones</a>(2,3)</code> | Create a rectangular matrix with 2 rows and 3 columns of 1s. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+rand(2)
+```
+
+</td>
+<td>Create a square matrix with 2 rows and 2 columns.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+zeros(2,3)
+```
+
+</td>
+<td>Create a rectangular matrix with 2 rows and 3 columns of 0s.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+ones(2,3)
+```
+
+</td>
+<td>Create a rectangular matrix with 2 rows and 3 columns of 1s.</td>
+</tr>
+</tbody>
+</table>
 
 ## Array Indexing
 
-| Example | Description |
-| --- | --- |
-| <code>A(<a href="https://www.mathworks.com/help/matlab/ref/double.end.html">end</a>,2)</code> | Access the element in the second column of the last row. |
-| `A(2,:)` | Access the entire second row. |
-| `A(1:3,:)` | Access all columns of the first three rows. |
-| `A(2) = 11` | Change the value of the second element of an array to 11. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+A(end,2)
+```
+
+</td>
+<td>Access the element in the second column of the last row.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+A(2,:)
+```
+
+</td>
+<td>Access the entire second row.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+A(1:3,:)
+```
+
+</td>
+<td>Access all columns of the first three rows.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+A(2) = 11
+```
+
+</td>
+<td>Change the value of the second element of an array to 11.</td>
+</tr>
+</tbody>
+</table>
 
 ## Array Operations
 
-| Example | Description |
-| --- | --- |
-| <code>[1&nbsp;2;&nbsp;3&nbsp;4]&nbsp;+&nbsp;1</code><br><code>ans&nbsp;=</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5</code> | Perform array addition. |
-| <code>[1&nbsp;1;&nbsp;1&nbsp;1]*[2&nbsp;2;&nbsp;2&nbsp;2]</code><br><code>ans&nbsp;=</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4</code> | Perform matrix multiplication. |
-| <code>[1&nbsp;1;&nbsp;1&nbsp;1].*[2&nbsp;2;&nbsp;2&nbsp;2]</code><br><code>ans&nbsp;=</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2</code> | Perform element-wise multiplication. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+[1 2; 3 4] + 1
+```
+
+```text
+ans =
+     2     3
+     4     5
+```
+
+</td>
+<td>Perform array addition.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[1 1; 1 1]*[2 2; 2 2]
+```
+
+```text
+ans =
+     4     4
+     4     4
+```
+
+</td>
+<td>Perform matrix multiplication.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[1 1; 1 1].*[2 2; 2 2]
+```
+
+```text
+ans =
+     2     2
+     2     2
+```
+
+</td>
+<td>Perform element-wise multiplication.</td>
+</tr>
+</tbody>
+</table>
 
 ## Multiple Outputs
 
-| Example | Description |
-| --- | --- |
-| <code>[xrow,xcol] = <a href="https://www.mathworks.com/help/matlab/ref/double.size.html">size</a>(x)</code> | Save the number of rows and columns in x to two different variables. |
-| <code>[xMax,idx] = <a href="https://www.mathworks.com/help/matlab/ref/double.max.html">max</a>(x)</code> | Calculate the maximum value of x and its corresponding index value. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+[xrow,xcol] = size(x)
+```
+
+</td>
+<td>Save the number of rows and columns in x to two different variables.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+[xMax,idx] = max(x)
+```
+
+</td>
+<td>Calculate the maximum value of x and its corresponding index value.</td>
+</tr>
+</tbody>
+</table>
 
 ## Documentation
 
-| Example | Description |
-| --- | --- |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/doc.html">doc</a> <a href="https://www.mathworks.com/help/matlab/ref/randi.html">randi</a></code> | Open the documentation page for the randi function. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+doc randi
+```
+
+</td>
+<td>Open the documentation page for the randi function.</td>
+</tr>
+</tbody>
+</table>
 
 ## Plots
 
-| Example | Description |
-| --- | --- |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/plot.html">plot</a>(x,y,"ro--",LineWidth=5)</code> | Plot a red (r) dashed (--) line with a circle (o) marker, with a heavy line width. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/hold.html">hold</a> on</code> | Add the next line to the existing plot. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/hold.html">hold</a> off</code> | Create new axes for the next plotted line. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/title.html">title</a>("My Title")</code> | Add a title to a plot. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/xlabel.html">xlabel</a>("x")</code><br><code><a href="https://www.mathworks.com/help/matlab/ref/ylabel.html">ylabel</a>("y")</code> | Add labels to axes. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/legend.html">legend</a>("a","b","c")</code> | Add a legend to a plot. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+plot(x,y,"ro--",LineWidth=5)
+```
+
+</td>
+<td>Plot a red (r) dashed (--) line with a circle (o) marker, with a heavy line width.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+hold on
+```
+
+</td>
+<td>Add the next line to the existing plot.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+hold off
+```
+
+</td>
+<td>Create new axes for the next plotted line.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+title("My Title")
+```
+
+</td>
+<td>Add a title to a plot.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+xlabel("x")
+ylabel("y")
+```
+
+</td>
+<td>Add labels to axes.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+legend("a","b","c")
+```
+
+</td>
+<td>Add a legend to a plot.</td>
+</tr>
+</tbody>
+</table>
 
 ## Tables
 
-| Example | Description |
-| --- | --- |
-| `data.HeightYards` | Extract the variable HeightYards from the table data. |
-| `data.HeightMeters = data.HeightYards*0.9144` | Derive a table variable from existing data. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+data.HeightYards
+```
+
+</td>
+<td>Extract the variable HeightYards from the table data.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+data.HeightMeters = data.HeightYards*0.9144
+```
+
+</td>
+<td>Derive a table variable from existing data.</td>
+</tr>
+</tbody>
+</table>
 
 ## Logical Indexing
 
-| Example | Description |
-| --- | --- |
-| `[5 10 15] > 12` | Compare the elements of a vector to the value 12. |
-| `v1(v1 > 6)` | Extract all elements of v1 that are greater than 6. |
-| `x(x==999) = 1` | Replace all values in x that are equal to 999 with the value 1. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+[5 10 15] > 12
+```
+
+</td>
+<td>Compare the elements of a vector to the value 12.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+v1(v1 > 6)
+```
+
+</td>
+<td>Extract all elements of v1 that are greater than 6.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+x(x==999) = 1
+```
+
+</td>
+<td>Replace all values in x that are equal to 999 with the value 1.</td>
+</tr>
+</tbody>
+</table>
 
 ## Programming
 
-| Example | Description |
-| --- | --- |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/if.html">if</a>&nbsp;x&nbsp;&gt;&nbsp;0.5</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;y&nbsp;=&nbsp;3</code><br><code><a href="https://www.mathworks.com/help/matlab/ref/else.html">else</a></code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;y&nbsp;=&nbsp;4</code><br><code><a href="https://www.mathworks.com/help/matlab/ref/end.html">end</a></code> | If x is greater than 0.5, set y to 3.<br><br>Otherwise, set y to 4. |
-| <code><a href="https://www.mathworks.com/help/matlab/ref/for.html">for</a>&nbsp;c&nbsp;=&nbsp;1:3</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.mathworks.com/help/matlab/ref/disp.html">disp</a>(c)</code><br><code><a href="https://www.mathworks.com/help/matlab/ref/end.html">end</a></code> | The loop counter (c) progresses through the values 1:3 (1, 2, and 3).<br><br>The loop body displays each value of c. |
+<table>
+<thead><tr><th align="left">Example</th><th align="left">Description</th></tr></thead>
+<tbody>
+
+<tr>
+<td>
+
+```matlab
+if x > 0.5
+    y = 3
+else
+    y = 4
+end
+```
+
+</td>
+<td>If x is greater than 0.5, set y to 3.<br><br>Otherwise, set y to 4.</td>
+</tr>
+<tr>
+<td>
+
+```matlab
+for c = 1:3
+    disp(c)
+end
+```
+
+</td>
+<td>The loop counter (c) progresses through the values 1:3 (1, 2, and 3).<br><br>The loop body displays each value of c.</td>
+</tr>
+</tbody>
+</table>
